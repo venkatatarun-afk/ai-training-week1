@@ -1,1 +1,2 @@
-"# AI Training Week 1" | Out-File README.md -Encoding utf8
+AI Training Week 1
+This project contains Python data analysis and visualization tasks.
